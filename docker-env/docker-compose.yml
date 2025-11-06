@@ -1,0 +1,64 @@
+version: '3.8'
+
+services:
+  # Blue Team - SIEM/Logging
+  elasticsearch:
+    image: docker.elastic.co/elasticsearch/elasticsearch:8.11.3
+    container_name: elasticsearch
+    environment:
+      - xpack.security.enabled=false
+      - discovery.type=single-node
+    ulimits:
+      memlock:
+        soft: -1
+        hard: -1
+    volumes:
+      - esdata:/usr/share/elasticsearch/data
+    ports:
+      - 9200:9200
+    networks:
+      - cyber-net
+
+  kibana:
+    image: docker.elastic.co/kibana/kibana:8.11.3
+    container_name: kibana
+    environment:
+      - ELASTICSEARCH_HOSTS=http://elasticsearch:9200
+    ports:
+      - 5601:5601
+    depends_on:
+      - elasticsearch
+    networks:
+      - cyber-net
+
+  # Red Team - Kali Linux pour les outils d'attaque
+  kali:
+    image: kalilinux/kali-rolling
+    container_name: kali-red-team
+    tty: true
+    cap_add:
+      - NET_ADMIN
+      - NET_RAW
+    security_opt:
+      - seccomp:unconfined
+    volumes:
+      - ./kali-tools:/root/tools
+    networks:
+      - cyber-net
+
+  # Target - Un serveur web vulnérable simple pour les tests
+  vulnerable-web:
+    image: vulnerables/web-dvwa
+    container_name: dvwa-target
+    ports:
+      - 8080:80
+    networks:
+      - cyber-net
+
+volumes:
+  esdata:
+    driver: local
+
+networks:
+  cyber-net:
+    driver: bridge
