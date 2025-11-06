@@ -10,6 +10,9 @@ Cette section liste les outils essentiels pour la défense, la détection d'inci
 | **Splunk** | Plateforme de sécurité et d'observabilité pour l'analyse de données machine. | [Splunk.com](https://www.splunk.com/) |
 | **Wazuh** | Plateforme de sécurité open-source pour la détection des menaces, la surveillance de l'intégrité des fichiers, et la réponse aux incidents. | [Wazuh.com](https://wazuh.com/) |
 | **Sysmon** | Service système Windows qui surveille et enregistre l'activité du système dans le journal des événements Windows. | [Microsoft Docs](https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon) |
+| **GRR Rapid Response** | Agent de réponse aux incidents pour l'analyse forensique à distance. | [GitHub - GRR](https://github.com/google/grr) |
+| **TheHive** | Plateforme de réponse aux incidents open-source pour la collaboration. | [TheHive-Project.org](https://thehive-project.org/) |
+| **MISP** | Plateforme de partage d'informations sur les menaces (Threat Intelligence). | [MISP-Project.org](https://www.misp-project.org/) |
 
 ## Détection d'Intrusion (IDS/IPS)
 

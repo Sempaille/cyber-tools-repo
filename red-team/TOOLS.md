@@ -10,6 +10,8 @@ Cette section liste les outils pour la reconnaissance, l'exploitation, le post-e
 | **Masscan** | Scanner de ports ultra-rapide, capable de scanner l'Internet entier en quelques minutes. | [GitHub - Masscan](https://github.com/robertdavidgraham/masscan) |
 | **Shodan** | Moteur de recherche pour les appareils connectés à Internet. | [Shodan.io](https://www.shodan.io/) |
 | **Maltego** | Outil de reconnaissance graphique pour l'analyse de liens entre entités. | [Maltego.com](https://www.maltego.com/) |
+| **BloodHound** | Outil d'analyse des relations dans un environnement Active Directory. | [GitHub - BloodHound](https://github.com/BloodHoundAD/BloodHound) |
+| **Impacket** | Collection de classes Python pour travailler avec les protocoles réseau. | [GitHub - Impacket](https://github.com/SecureAuthCorp/impacket) |
 
 ## Exploitation et Post-Exploitation
 
@@ -34,3 +36,4 @@ Cette section liste les outils pour la reconnaissance, l'exploitation, le post-e
 | **Cobalt Strike** | Plateforme commerciale de simulation d'adversaire (C2). | [CobaltStrike.com](https://www.cobaltstrike.com/) |
 | **Caldera** | Plateforme d'émulation d'adversaire open-source de la NSA. | [GitHub - Caldera](https://github.com/mitre/caldera) |
 | **Empire** | Framework de post-exploitation PowerShell et Python. | [GitHub - Empire](https://github.com/BC-SECURITY/Empire) |
+| **GoPhish** | Framework open-source pour les simulations de phishing. | [GoPhish.com](https://gophish.com/) |

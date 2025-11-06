@@ -27,6 +27,8 @@ Les outils de la Blue Team sont axés sur la **prévention**, la **détection** 
 | **Analyse Forensique** | **Volatility** | Framework d'extraction d'artefacts numériques à partir d'échantillons de mémoire vive. |
 | | **Autopsy** | Outil d'analyse forensique numérique open-source. |
 | **Analyse de Malware** | **Ghidra** | Outil d'ingénierie inverse (reverse engineering) de la NSA. |
+| **Threat Intel/IR** | **MISP** | Plateforme de partage d'informations sur les menaces. |
+| | **TheHive** | Plateforme de réponse aux incidents. |
 
 Pour une liste détaillée, consultez le fichier [blue-team/TOOLS.md](./blue-team/TOOLS.md).
 
@@ -43,6 +45,8 @@ Les outils de la Red Team sont utilisés pour simuler des attaques réelles, per
 | **Post-Exploitation/C2** | **Cobalt Strike** | Plateforme commerciale de simulation d'adversaire (C2). |
 | | **Caldera** | Plateforme d'émulation d'adversaire open-source de la NSA. |
 | **Web Application** | **Burp Suite** | Suite d'outils pour les tests de sécurité des applications web. |
+| **Active Directory** | **BloodHound** | Outil d'analyse des relations dans un environnement Active Directory. |
+| **Phishing** | **GoPhish** | Framework open-source pour les simulations de phishing. |
 
 Pour une liste détaillée, consultez le fichier [red-team/TOOLS.md](./red-team/TOOLS.md).
 
@@ -55,6 +59,8 @@ La Purple Team est la fonction qui assure la collaboration et le feedback contin
 | **MITRE ATT&CK** | Base de connaissances des tactiques et techniques des adversaires. | Alignement des tests Red Team sur les capacités Blue Team. |
 | **Caldera** | Plateforme d'émulation d'adversaire. | Exécuter des scénarios d'attaque pour tester la détection Blue Team. |
 | **Atomic Red Team** | Ensemble de tests unitaires pour simuler des techniques ATT&CK. | Automatiser les tests de détection. |
+| **BAS** | **Picus Security (BAS)** | Plateforme de Simulation de Brèche et d'Attaque. |
+| **Reporting** | **VECTR** | Plateforme pour suivre et gérer les exercices Red Team. |
 
 Pour une liste détaillée, consultez le fichier [purple-team/TOOLS.md](./purple-team/TOOLS.md).
 
